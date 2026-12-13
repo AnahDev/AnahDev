@@ -1,5 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+It's+Ana!;I'm+Web+Developer...;And+I'm+from+Venezuela)](https://git.io/typing-svg)
 
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&duration=2500&size=30&color=7AF79A&center=true&vCenter=true&width=520&lines=Hey!+It's+Ana!;I'm+Web+Developer...;And+I'm+from+Venezuela" alt="Typing SVG">
+</p>
 <!-- If you enjoyed this, please consider giving a star to the repository on my GitHub profile. -->
 
   <!-- Welcome -->
