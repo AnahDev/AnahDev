@@ -1,4 +1,4 @@
-<p  align="center">[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+It's+Ana!;I'm+Web+Developer...;And+I'm+from+Venezuela)](https://git.io/typing-svg) </p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+It's+Ana!;I'm+Web+Developer...;And+I'm+from+Venezuela)](https://git.io/typing-svg)
 
 <!-- If you enjoyed this, please consider giving a star to the repository on my GitHub profile. -->
 
@@ -8,7 +8,7 @@
   <!-- Typing Text -->
   <!--
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=ROBOT&duration=2500&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+I'm+a+Full+Stack+Developer.">
+  <img src="https://readme-typing-svg.herokuapp.com?font=ROBOT&duration=2500&size=20&color=39FF14&background=000000&center=true&vCenter=true&width=490&lines=%3E+I'm+a+Full+Stack+Developer...And+I'm+from+Venezuela">
 </p>
 -->
 
